@@ -1,0 +1,1 @@
+var e=1200,t=class{shown=new Set;help;constructor(e){this.help=e}take(e){return this.help||this.shown.has(e)?!1:(this.shown.add(e),!0)}soon(t,n){if(n.kind!==void 0&&!this.take(n.kind))return;let r=()=>{n.gone?.()||(n.wait?.()?t.later(n.retryMs??e,r):n.show())};t.later(e,r)}};export{t};

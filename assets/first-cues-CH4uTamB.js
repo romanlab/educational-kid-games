@@ -1,1 +1,0 @@
-var e=1200,t=class{shown=new Set;help;constructor(e){this.help=e}take(e){return this.help||this.shown.has(e)?!1:(this.shown.add(e),!0)}};export{t as n,e as t};
