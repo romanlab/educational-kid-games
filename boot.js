@@ -1,4 +1,7 @@
 (function () {
+  try {
+    performance.mark('ekg:boot');
+  } catch {}
   var KEY = 'ekg-journal';
   var MAX = 50;
   var REPEAT_MS = 60000;
@@ -37,6 +40,7 @@
       } else {
         var entry = { at: now, kind: kind, message: String(message).slice(0, 300) };
         if (where) entry.where = where;
+        if (root.dataset.build) entry.build = root.dataset.build;
         list.push(entry);
       }
       localStorage.setItem(KEY, JSON.stringify(list.slice(-MAX)));
