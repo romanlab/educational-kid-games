@@ -1,0 +1,1 @@
+.town-library-scene .lib-breath{transform-box:fill-box;transform-origin:50% 100%;animation:3.8s ease-in-out infinite lib-breath}.town-library-scene.lib-still .lib-breath{animation:none}@keyframes lib-breath{0%,to{transform:scale(1)}50%{transform:scale(1.02,1.06)}}@media (prefers-reduced-motion:reduce){.town-library-scene .lib-breath{animation:none}}
