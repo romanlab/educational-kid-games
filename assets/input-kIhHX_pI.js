@@ -1,0 +1,1 @@
+var e=class{angle;x0=0;a0=0;ptPerCm;o;constructor(e,t=0,n={}){this.ptPerCm=e,this.angle=t,this.o=n}begin(e){this.x0=e,this.a0=this.angle}drag(e){let t=(e-this.x0)/Math.max(1,this.ptPerCm()),n=this.a0+t*(this.o.perCm??.55);return this.angle=Math.max(this.o.min??-1/0,Math.min(this.o.max??1/0,n)),this.angle}},t=.9,n=.9;function r(e,n=t){return n*e}export{e as n,r,n as t};
